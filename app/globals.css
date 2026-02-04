@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    @apply bg-background text-gray-800 font-body;
+  }
+
+  h1 {
+    @apply text-4xl font-display font-bold text-gray-800;
+  }
+
+  h2 {
+    @apply text-2xl font-display font-semibold text-gray-700;
+  }
+
+  h3 {
+    @apply text-xl font-display font-medium text-gray-600;
+  }
+
+  p {
+    @apply text-base font-body text-gray-600 leading-relaxed;
+  }
+}
+
+@layer components {
+  .text-explanation {
+    @apply text-lg leading-loose;
+  }
+
+  .btn-primary {
+    @apply bg-primary-500 hover:bg-primary-600 text-white font-display font-semibold px-6 py-3 rounded-2xl shadow-soft transition-all duration-200 hover:shadow-card;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary-500 hover:bg-secondary-600 text-white font-display font-semibold px-6 py-3 rounded-2xl shadow-soft transition-all duration-200 hover:shadow-card;
+  }
+
+  .card {
+    @apply bg-white rounded-3xl shadow-soft p-6;
+  }
+
+  .card-highlighted {
+    @apply bg-gradient-to-br from-primary-50 to-secondary-50 rounded-3xl shadow-card p-6 border-2 border-primary-200;
+  }
+}
